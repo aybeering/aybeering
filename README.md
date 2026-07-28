@@ -13,19 +13,7 @@ I turn falsifiable research loops into reusable tools: signal capture, replay ba
 | Project | What it is |
 |---------|------------|
 | [SuanAgent](https://github.com/aybeering/SuanAgent) | Self-iterating strategy prototype: validate → gated accept/rollback → reproducible loop |
-| [suan-signal](https://github.com/aybeering/suan-signal) | Polymarket BTC 5m signal SDK (Binance SBE / Chainlink / CLOB) |
-| [polymarket-btc-5m-autoresearch](https://github.com/aybeering/polymarket-btc-5m-autoresearch) | Falsification-first autoresearch: capture, replay, paper trading, fixed keep/discard contract |
-| [deep-research-autoloop-benchmark](https://github.com/aybeering/deep-research-autoloop-benchmark) | Prompt-driven research agent benchmark for stability and batch regression |
-
-<details>
-<summary>More repos</summary>
-
-- [alemer](https://github.com/aybeering/alemer) — AI tech-fit diagnostic app
-- [Suan-polymarket-bot](https://github.com/aybeering/Suan-polymarket-bot) — Polymarket trading bot infrastructure skeleton
-- [opt_agent](https://github.com/aybeering/opt_agent) — Optimization-oriented agent experiments
-- [review-agent](https://github.com/aybeering/review-agent) — Review agent practice
-
-</details>
+| [Suan-polymarket-bot](https://github.com/aybeering/Suan-polymarket-bot) | Open Polymarket trading bot infrastructure skeleton |
 
 ---
 
