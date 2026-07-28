@@ -1,85 +1,39 @@
-I like change the world
+### Hi, I'm aybeering
 
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-31%20hrs%2045%20mins-blue?style=flat)
+Shanghai · Building **AI agents** and **strategy research infrastructure**
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2055%20mins-blue?style=flat)
+I turn falsifiable research loops into reusable tools: signal capture, replay backtests, self-iterating strategies, and accept/rollback gates.
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![skills](https://skillicons.dev/icons?i=python,ts,rust,docker,pytorch,fastapi,react,githubactions)
 
-**🐱 My GitHub Data** 
+---
 
-> 📦 86.5 kB Used in GitHub's Storage 
- > 
-> 🏆 514 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 22 Public Repositories 
- > 
-> 🔑 20 Private Repositories 
- > 
-**I'm an Early 🐤** 
+### Featured projects
 
-```text
-🌞 Morning                390 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
-🌆 Daytime                1842 commits        ██████████████░░░░░░░░░░░   55.18 % 
-🌃 Evening                663 commits         █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
-🌙 Night                  443 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
-```
-📅 **I'm Most Productive on Wednesday** 
+| Project | What it is |
+|---------|------------|
+| [SuanAgent](https://github.com/aybeering/SuanAgent) | Self-iterating strategy prototype: validate → gated accept/rollback → reproducible loop |
+| [suan-signal](https://github.com/aybeering/suan-signal) | Polymarket BTC 5m signal SDK (Binance SBE / Chainlink / CLOB) |
+| [polymarket-btc-5m-autoresearch](https://github.com/aybeering/polymarket-btc-5m-autoresearch) | Falsification-first autoresearch: capture, replay, paper trading, fixed keep/discard contract |
+| [deep-research-autoloop-benchmark](https://github.com/aybeering/deep-research-autoloop-benchmark) | Prompt-driven research agent benchmark for stability and batch regression |
 
-```text
-Monday                   507 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
-Tuesday                  524 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
-Wednesday                656 commits         █████░░░░░░░░░░░░░░░░░░░░   19.65 % 
-Thursday                 572 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
-Friday                   389 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-Saturday                 425 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
-Sunday                   265 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
-```
+<details>
+<summary>More repos</summary>
 
+- [alemer](https://github.com/aybeering/alemer) — AI tech-fit diagnostic app
+- [Suan-polymarket-bot](https://github.com/aybeering/Suan-polymarket-bot) — Polymarket trading bot infrastructure skeleton
+- [opt_agent](https://github.com/aybeering/opt_agent) — Optimization-oriented agent experiments
+- [review-agent](https://github.com/aybeering/review-agent) — Review agent practice
 
-📊 **This Week I Spent My Time On** 
+</details>
 
-```text
-🕑︎ Time Zone: Asia/Shanghai
+---
 
-💬 Programming Languages: 
-No Activity Tracked This Week
+### Commits & activity
 
-🔥 Editors: 
-No Activity Tracked This Week
+<p>
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=aybeering&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=24292F&text_color=57606A&icon_color=0969DA&ring_color=0969DA" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=aybeering&hide_border=true&mode=weekly&background=00000000&stroke=D0D7DE&ring=0969DA&fire=CF222E&currStreakNum=24292F&sideNums=24292F&currStreakLabel=57606A&sideLabels=57606A&dates=656D76" alt="GitHub streak (weekly)" />
+</p>
 
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in Python** 
-
-```text
-Python                   33 repos            ██████████████████░░░░░░░   71.74 % 
-TypeScript               6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-HTML                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/aybeering/aybeering/main/assets/bar_graph.png)
-
-
- Last Updated on 27/07/2026 20:04:55 UTC
-<!--END_SECTION:waka-->
+![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=aybeering&bg_color=ffffff&color=0969da&line=54aeff&point=0969da&area=true&hide_border=true)
