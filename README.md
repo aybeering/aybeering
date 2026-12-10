@@ -1,3 +1,5 @@
+**English** | [简体中文](./README.zh-CN.md)
+
 ## Hi, I'm aybeering
 
 I spend most of my time on two separate things: **prediction market making** (both the strategies and the systems that run them) and **proactive AI agents**.
