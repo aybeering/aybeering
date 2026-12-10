@@ -1,8 +1,6 @@
 ## Hi, I'm aybeering
 
-Building **market-making systems for prediction markets** and **proactive, perception-driven agent infrastructure**.
-
-My work sits at the intersection of **CLOB market microstructure** and **autonomous human-AI systems**—engineering deterministic execution and replay pipelines where adverse selection is measurable, alongside low-latency perception modules that allow agents to observe workspace context silently and act with calibrated initiative.
+Working on two independent tracks: **prediction market making** and **proactive agent infrastructure**.
 
 ### Current Focus
 
@@ -12,7 +10,9 @@ Prediction market order books are thin, event-driven, and unforgiving of naive a
 #### 2. Proactive Agent Infrastructure
 Most AI agents today are passive: they wait for a prompt, lack awareness of what you're actually working on, and either interrupt too often or act without reliable verification. I'm working on perception and runtime primitives that let agents quietly understand workspace context, judge *when* to take initiative, and verify their actions safely.
 
-### Stack
+### Stack & Workflow
+
+I write most of my code with AI, and spend the real effort making sure it doesn't turn into AI slop.
 
 `TypeScript / Node.js` · `Python` · `Swift (Native Perception)` · `Polygon / EVM CLOB` · `MCP & Agent Runtimes`
 
