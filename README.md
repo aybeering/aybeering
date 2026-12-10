@@ -7,10 +7,10 @@ What ties them together for me is pretty simple—I like building things that ho
 ### Current Focus
 
 #### 1. Prediction Market Making
-Prediction market books are thin, noisy, and quick to punish wishful thinking—a strategy that looks great on paper can fall apart fast once real queue dynamics and bad fills show up. I research quoting and pricing strategies alongside the execution and replay tools behind them, so I actually know whether an edge is real before putting money behind it.
+Prediction market order books are thin, event-driven, and unforgiving of naive assumptions—most strategies that look good on paper break down once queue priority, adverse selection, and live state drift enter the picture. I research quoting and pricing strategies alongside the execution and replay infrastructure behind them, so edge is genuinely measurable before capital is at risk and live systems stay deterministic under real market stress.
 
-#### 2. Proactive AI Agents
-Most AI agents today just sit there waiting for a prompt, with no clue what you're actually doing—and when they do try to help, they're either annoying or unreliable. I'm building lightweight perception and agent workflows so they can quietly read the room, step in only when it actually makes sense, and double-check their own work.
+#### 2. Proactive Agent Infrastructure
+Most AI agents today are passive: they wait for a prompt, lack awareness of what you're actually working on, and either interrupt too often or act without reliable verification. I'm working on perception and runtime primitives that let agents quietly understand workspace context, judge *when* to take initiative, and verify their actions safely.
 
 ### How I Build
 
@@ -18,11 +18,11 @@ I write most of my code with AI. Models are great at typing fast, so I focus on 
 
 ### Interests
 
-I have a soft spot for **uncertainty**, **normal distributions**, and **periodic functions**.
+Drawn to **uncertainty**, **normal distributions**, and **periodic functions**.
 
 ### Reach Out
 
-Always down to chat about prediction markets, proactive agents, or anything around probability and code.
+Open to conversations on prediction markets, proactive agents, or anything around probability and software.
 
 - **Website**: [ayb.best](https://ayb.best)
 - **X**: [@aybeering](https://x.com/aybeering)
