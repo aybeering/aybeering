@@ -7,15 +7,14 @@ My work sits at the intersection of **CLOB market microstructure** and **autonom
 ### Current Focus
 
 #### 1. Prediction Market Making
-Prediction market order books are thin, event-driven, and unforgiving of naive assumptions—most strategies that look good on paper break down once queue priority, adverse selection, and live state drift enter the picture. I'm building execution and replay infrastructure so that edge is genuinely measurable before capital is at risk, and live quoting stays deterministic and recoverable under real market stress.
+Prediction market order books are thin, event-driven, and unforgiving of naive assumptions—most strategies that look good on paper break down once queue priority, adverse selection, and live state drift enter the picture. I research quoting and pricing strategies alongside the execution and replay infrastructure behind them, so edge is genuinely measurable before capital is at risk and live systems stay deterministic under real market stress.
 
 #### 2. Proactive Agent Infrastructure
 Most AI agents today are passive: they wait for a prompt, lack awareness of what you're actually working on, and either interrupt too often or act without reliable verification. I'm working on perception and runtime primitives that let agents quietly understand workspace context, judge *when* to take initiative, and verify their actions safely.
 
-### Public Repositories & Stack
+### Stack
 
-- **[Suan-polymarket-bot](https://github.com/aybeering/Suan-polymarket-bot)** — Polymarket market data, execution, reconciliation, and recovery infrastructure *(live pricing models, quoting strategies, and alpha research are maintained in private repositories)*.
-- **Core Stack**: `TypeScript / Node.js` · `Python` · `Swift (Native Perception)` · `Polygon / EVM CLOB` · `MCP & Agent Runtimes`
+`TypeScript / Node.js` · `Python` · `Swift (Native Perception)` · `Polygon / EVM CLOB` · `MCP & Agent Runtimes`
 
 ### Reach Out
 
