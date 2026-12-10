@@ -12,11 +12,9 @@ Prediction market order books are thin, event-driven, and unforgiving of naive a
 #### 2. Proactive Agent Infrastructure
 Most AI agents today are passive: they wait for a prompt, lack awareness of what you're actually working on, and either interrupt too often or act without reliable verification. I'm working on perception and runtime primitives that let agents quietly understand workspace context, judge *when* to take initiative, and verify their actions safely.
 
-### Stack & Workflow
+### How I Build
 
-I write most of my code with AI, and spend the real effort making sure it doesn't turn into AI slop.
-
-`TypeScript / Node.js` · `Python` · `Swift (Native Perception)` · `Polygon / EVM CLOB` · `MCP & Agent Runtimes`
+Most of my code is written with AI—I treat models as high-speed implementers while owning the problem framing, architecture, and verification myself. The real work isn't generating code faster; it's keeping AI from shipping slop through tight boundaries, deterministic tests, and continuous cleanup so systems stay understandable as they grow.
 
 ### Reach Out
 
