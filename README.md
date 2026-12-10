@@ -1,27 +1,31 @@
-### Hi, I'm aybeering
+## Hi, I'm aybeering
 
-Shanghai · Building **AI agents** and **strategy research infrastructure**
+Building **market-making systems for prediction markets** and **proactive, perception-driven agent infrastructure**.
 
-I turn falsifiable research loops into reusable tools: signal capture, replay backtests, self-iterating strategies, and accept/rollback gates.
+My work sits at the intersection of **CLOB market microstructure** and **autonomous human-AI systems**—engineering deterministic execution and replay pipelines where adverse selection is measurable, alongside low-latency perception modules that allow agents to observe workspace context silently and act with calibrated initiative.
 
-![skills](https://skillicons.dev/icons?i=python,ts,rust,docker,pytorch,fastapi,react,githubactions)
+### Current Focus
 
----
+#### 1. Prediction Market Making (Polymarket CLOB)
+- **Order-Book Microstructure & Quoting**: Inventory-aware market making on binary and multi-outcome order books, queue-priority dynamics, and regime-adaptive spread/skew control.
+- **Deterministic Replay & Markout Forensics**: Tick- and print-level execution simulation, realistic queue-depletion modeling, and multi-horizon post-fill markout attribution to separate true spread capture from toxic flow and terminal variance.
+- **Execution & State Reliability**: Low-latency WebSocket book synchronization, order-lifecycle safety guards, automated on-chain/off-chain reconciliation, and crash recovery.
 
-### Featured projects
+#### 2. Agent Infrastructure (Proactivity & Perception)
+- **Multimodal Perception Modules**: Low-overhead visual region-of-interest capture, accessibility-tree + on-device OCR fusion, and structured hot-context packaging for real-time environment awareness.
+- **Calibrated Proactivity**: Event-driven background context pre-warming paired with non-intrusive human-in-the-loop triggers—moving agents beyond passive prompt-response loops toward timing-aware collaboration.
+- **Execution & Verification Harnesses**: Decoupled control-plane / compute-plane sandboxes, standardized event-stream and MCP tool interfaces, and fast verification loops.
 
-| Project | What it is |
-|---------|------------|
-| [SuanAgent](https://github.com/aybeering/SuanAgent) | Self-iterating strategy prototype: validate → gated accept/rollback → reproducible loop |
-| [Suan-polymarket-bot](https://github.com/aybeering/Suan-polymarket-bot) | Open Polymarket trading bot infrastructure skeleton |
+### Public Repositories & Stack
 
----
+- **[Suan-polymarket-bot](https://github.com/aybeering/Suan-polymarket-bot)** — Polymarket market data, execution, reconciliation, and recovery infrastructure *(live pricing models, quoting strategies, and alpha research are maintained in private repositories)*.
+- **Core Stack**: `TypeScript / Node.js` · `Python` · `Swift (Native Perception)` · `Polygon / EVM CLOB` · `MCP & Agent Runtimes`
 
-### Commits & activity
+### Reach Out
 
-<p>
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=aybeering&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=24292F&text_color=57606A&icon_color=0969DA&ring_color=0969DA" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=aybeering&hide_border=true&mode=weekly&background=00000000&stroke=D0D7DE&ring=0969DA&fire=CF222E&currStreakNum=24292F&sideNums=24292F&currStreakLabel=57606A&sideLabels=57606A&dates=656D76" alt="GitHub streak (weekly)" />
-</p>
+Always open to technical discussions on prediction-market microstructure, execution replay/forensics, and proactive agent architectures.
 
-![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=aybeering&bg_color=ffffff&color=0969da&line=54aeff&point=0969da&area=true&hide_border=true)
+- **Website**: [ayb.best](https://ayb.best)
+- **X**: [@aybeering](https://x.com/aybeering)
+- **Email**: [zeeyoungyio@gmail.com](mailto:zeeyoungyio@gmail.com)
+- **GitHub**: [@aybeering](https://github.com/aybeering)
