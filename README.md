@@ -6,15 +6,11 @@ My work sits at the intersection of **CLOB market microstructure** and **autonom
 
 ### Current Focus
 
-#### 1. Prediction Market Making (Polymarket CLOB)
-- **Order-Book Microstructure & Quoting**: Inventory-aware market making on binary and multi-outcome order books, queue-priority dynamics, and regime-adaptive spread/skew control.
-- **Deterministic Replay & Markout Forensics**: Tick- and print-level execution simulation, realistic queue-depletion modeling, and multi-horizon post-fill markout attribution to separate true spread capture from toxic flow and terminal variance.
-- **Execution & State Reliability**: Low-latency WebSocket book synchronization, order-lifecycle safety guards, automated on-chain/off-chain reconciliation, and crash recovery.
+#### 1. Prediction Market Making
+Prediction market order books are thin, event-driven, and unforgiving of naive assumptions—most strategies that look good on paper break down once queue priority, adverse selection, and live state drift enter the picture. I'm building execution and replay infrastructure so that edge is genuinely measurable before capital is at risk, and live quoting stays deterministic and recoverable under real market stress.
 
-#### 2. Agent Infrastructure (Proactivity & Perception)
-- **Multimodal Perception Modules**: Low-overhead visual region-of-interest capture, accessibility-tree + on-device OCR fusion, and structured hot-context packaging for real-time environment awareness.
-- **Calibrated Proactivity**: Event-driven background context pre-warming paired with non-intrusive human-in-the-loop triggers—moving agents beyond passive prompt-response loops toward timing-aware collaboration.
-- **Execution & Verification Harnesses**: Decoupled control-plane / compute-plane sandboxes, standardized event-stream and MCP tool interfaces, and fast verification loops.
+#### 2. Proactive Agent Infrastructure
+Most AI agents today are passive: they wait for a prompt, lack awareness of what you're actually working on, and either interrupt too often or act without reliable verification. I'm working on perception and runtime primitives that let agents quietly understand workspace context, judge *when* to take initiative, and verify their actions safely.
 
 ### Public Repositories & Stack
 
