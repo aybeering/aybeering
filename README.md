@@ -1,6 +1,8 @@
 ## Hi, I'm aybeering
 
-Working on two independent tracks: **prediction market making** and **proactive agent infrastructure**.
+I build and research across two separate tracks: **prediction market making** (quoting strategies, deterministic execution, and replay systems) and **proactive agent infrastructure** (low-overhead perception and timing-aware runtimes).
+
+Both come down to the same habit: I care about systems that hold up against messy reality—whether that means live order-book adverse selection or noisy workspace context—rather than looking good only in clean demos.
 
 ### Current Focus
 
