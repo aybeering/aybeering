@@ -21,10 +21,10 @@ Open-source: [makerReplay](https://github.com/aybeering/makerReplay) — estimat
 - AI-assisted molecular design
 
 #### 3. AI Infrastructure for Independent Research
-1. Proactivity
-2. Context compression
-3. Codified workflows for automated research
-4. RSI (Recursive Self-Improvement)
+- Proactivity
+- Context compression
+- Codified workflows for automated research
+- RSI (Recursive Self-Improvement)
 
 ### How I Build
 
