@@ -4,24 +4,31 @@
 
 I'm an **independent researcher** studying **uncertainty**—and building the **AI infrastructure** needed to study it rigorously.
 
-In practice, that spans testing how uncertainty gets priced in live markets, exploring AI for chemistry, and engineering the tools and agents that let a solo researcher run tight, verifiable experiments instead of settling for clean backtests or fragile demos.
-
 ### Current Focus
 
-#### 1. Studying Uncertainty in Prediction Markets
-Prediction markets are real-money laboratories for uncertainty—order books are thin, event-driven, and unforgiving of naive assumptions. Most strategies that look good on paper break down once queue priority, adverse selection, and live state drift enter the picture. I research quoting and pricing strategies alongside the execution and replay infrastructure behind them, so edge is genuinely measurable before capital is at risk and live systems stay deterministic under real market stress.
+#### 1. Prediction Markets
+Focused on full-stack personal trading systems:
+- Backtesting & replay engines
+- Live trading infrastructure
+- Strategy research & development
+- AI-assisted trading
 
-I built [makerReplay](https://github.com/aybeering/makerReplay), an open-source tool that estimates how much of a trade at my price would reach my resting orders.
+Open-source: [makerReplay](https://github.com/aybeering/makerReplay) — estimates how much of a trade at my price would reach my resting orders.
 
 #### 2. AI for Chemistry
-Applying AI to chemical problems raises the same core challenge as any empirical domain: separating genuine signal from plausible-looking artifacts. I'm exploring how models, domain tools, and structured workflows can assist real chemical research—from hypothesis generation to reproducible, verifiable analysis.
+- Quantum chemical descriptor construction
+- AI-predicted force fields
+- AI-assisted molecular design
 
 #### 3. AI Infrastructure for Independent Research
-Studying complex systems solo requires leverage: turning hypotheses into data pipelines, replay engines, and checks without losing rigor. Most AI agents today are passive—they wait for a prompt, lack awareness of what you're actually working on, and either interrupt too often or act without reliable verification. I'm building perception and runtime primitives that let agents quietly understand workspace context, judge *when* to take initiative, and verify their actions safely.
+1. Proactivity
+2. Context compression
+3. Codified workflows for automated research
+4. RSI (Recursive Self-Improvement)
 
 ### How I Build
 
-I write most of my code with AI. Models are great at moving fast on implementation, so I focus on the parts a researcher can't delegate—framing the right questions, keeping the structure clean, and making sure the codebase doesn't quietly turn into AI slop.
+I write most of my code with AI. Models handle implementation speed well, so I focus on the parts a researcher can't delegate—framing the right questions, keeping the structure clean, and making sure the codebase doesn't quietly turn into AI slop.
 
 ### Interests
 
