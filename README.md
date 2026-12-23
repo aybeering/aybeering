@@ -2,9 +2,9 @@
 
 ## Hi, I'm aybeering
 
-I'm an **independent researcher** studying **uncertainty** and **AI for chemistry**—while building the **AI infrastructure** needed to carry out that research rigorously.
+I'm an **independent researcher** studying **uncertainty**—and building the **AI infrastructure** needed to study it rigorously.
 
-In practice, that spans testing how uncertainty gets priced in live markets, exploring AI-assisted chemical research, and engineering the tools and agents that let a solo researcher run tight, verifiable experiments instead of settling for clean backtests or fragile demos.
+In practice, that spans testing how uncertainty gets priced in live markets, exploring AI for chemistry, and engineering the tools and agents that let a solo researcher run tight, verifiable experiments instead of settling for clean backtests or fragile demos.
 
 ### Current Focus
 
